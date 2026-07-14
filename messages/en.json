@@ -1,1 +1,389 @@
-{}
+{
+  "nav": {
+    "brand": "Horizon Tech",
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "contact": "Contact",
+    "cta": "Get a Free Quote"
+  },
+  "footer": {
+    "brand": "Horizon Tech",
+    "tagline": "Building scalable digital products that improve efficiency and accelerate business growth for startups and growing businesses.",
+    "nav": {
+      "title": "Navigation"
+    },
+    "services": {
+      "title": "Services",
+      "custom_web_development": "Custom Web Development",
+      "mobile_app_development": "Mobile App Development",
+      "ai_chatbots": "AI Chatbots",
+      "business_automation": "Business Automation",
+      "cloud_solutions": "Cloud Solutions",
+      "technical_consulting": "Technical Consulting"
+    },
+    "contact": {
+      "title": "Contact Us"
+    },
+    "copyright": "© {year} {brand} Solutions Ltd. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "hero": {
+    "eyebrow": "Next-Gen Technology Partner",
+    "title": "Build Smarter. Scale Faster. Grow Further.",
+    "subtitle": "Horizon Tech Solutions develops custom software, AI-powered applications, and cloud solutions for startups and growing businesses.",
+    "cta_primary": "Start Your Project",
+    "cta_secondary": "Explore Services",
+    "stat_clients": "Clients Served",
+    "stat_projects": "Projects Delivered",
+    "stat_years": "Years of Experience",
+    "stat_satisfaction": "Client Satisfaction",
+    "badge1": "Custom Solutions",
+    "badge2": "AI-Powered",
+    "badge3": "Scalable & Secure",
+    "card_label": "Trusted by Growing Businesses",
+    "card_sub": "From concept to deployment, we deliver results.",
+    "card_title": "End-to-End Digital Solutions",
+    "float2_label": "Cloud-Ready",
+    "float2_sub": "Enterprise-grade infrastructure",
+    "float_label": "Fast Delivery",
+    "headline1": "Custom Software Built for Growth",
+    "headline2": "Intelligent Solutions for Modern Business",
+    "headline3": "Your Digital Transformation Starts Here",
+    "subtext": "We develop custom web apps, mobile solutions, and AI-powered tools that help startups and growing businesses scale faster and smarter."
+  },
+  "services": {
+    "eyebrow": "What We Build",
+    "title": "End-to-End Technology Services",
+    "subtitle": "From concept to deployment, we cover every layer of your digital product.",
+    "web_dev": {
+      "title": "Custom Web Development",
+      "description": "Pixel-perfect, performant web applications built with modern frameworks tailored to your business logic."
+    },
+    "mobile_dev": {
+      "title": "Mobile App Development",
+      "description": "Native and cross-platform mobile apps for iOS and Android that deliver seamless user experiences."
+    },
+    "ai_chatbots": {
+      "title": "AI Chatbots",
+      "description": "Intelligent conversational agents powered by the latest LLMs to automate support and drive engagement."
+    },
+    "automation": {
+      "title": "Business Automation",
+      "description": "End-to-end workflow automation that eliminates repetitive tasks and frees your team to focus on growth."
+    },
+    "uiux": {
+      "title": "UI/UX Design",
+      "description": "Research-driven design systems and interfaces that convert visitors into loyal customers."
+    },
+    "cloud": {
+      "title": "Cloud Solutions",
+      "description": "Scalable cloud architecture on AWS, GCP, or Azure — built for reliability, security, and cost efficiency."
+    },
+    "api": {
+      "title": "API Development",
+      "description": "Robust RESTful and GraphQL APIs that power your integrations and connect your digital ecosystem."
+    },
+    "consulting": {
+      "title": "Technical Consulting",
+      "description": "Strategic technology guidance to help you choose the right stack, architecture, and roadmap."
+    },
+    "support": {
+      "title": "Maintenance & Support",
+      "description": "Proactive monitoring, updates, and dedicated support so your products stay fast, secure, and reliable."
+    },
+    "badge": "Our Services",
+    "cta": {
+      "eyebrow": "Ready to get started?",
+      "primary": "Request a Quote",
+      "secondary": "Learn More",
+      "subtitle": "Let's discuss which solutions are right for your business.",
+      "title": "Transform Your Business Today"
+    },
+    "empty": "No services found",
+    "heading1": "Services & Solutions",
+    "heading2": "What We Offer",
+    "hero": {
+      "subtitle": "Comprehensive technology solutions tailored to your needs",
+      "title": {
+        "accent": "Solutions",
+        "line1": "Technology",
+        "line2": "for Every Challenge"
+      }
+    },
+    "learn_more": "Learn More",
+    "process": {
+      "step1": {
+        "desc": "We analyze your business goals and technical requirements to create a strategic roadmap.",
+        "title": "Discovery & Strategy"
+      },
+      "step2": {
+        "desc": "Our team designs and builds your solution using modern frameworks and best practices.",
+        "title": "Design & Development"
+      },
+      "step3": {
+        "desc": "We deploy, test, and provide ongoing support to ensure your success.",
+        "title": "Launch & Support"
+      },
+      "step4": {
+        "desc": "We deploy your solution, provide training, and ensure seamless integration with your existing systems.",
+        "title": "Deploy & Support"
+      },
+      "subtitle": "From concept to launch, we guide you through every phase.",
+      "title": "Our Development Process"
+    },
+    "subtext": "Scalable software built for your growth.",
+    "view_all": "View All Services"
+  },
+  "about": {
+    "eyebrow": "Our Story",
+    "title": "Technology That Moves Businesses Forward",
+    "body1": "Founded in 2016, Horizon Tech Solutions was built on a simple belief: great software should be accessible to every ambitious business, not just enterprise giants. We partner with startups and growing companies to design, build, and scale digital products that create real competitive advantage.",
+    "body2": "Our team of engineers, designers, and strategists brings deep expertise across the full technology stack. We don't just write code — we solve business problems with technology.",
+    "mission_label": "Our Mission",
+    "mission": {
+      "body": "We exist to empower businesses with intelligent, scalable technology solutions that eliminate inefficiencies and unlock new opportunities for growth. Every project we undertake is driven by a commitment to excellence and a deep understanding of our clients' unique challenges.",
+      "label": "Our Mission",
+      "title": "Building Technology That Matters"
+    },
+    "cta": {
+      "button": "Start Your Project",
+      "secondary": "Schedule a Consultation",
+      "subtitle": "Let's transform your vision into scalable, intelligent software solutions.",
+      "title": {
+        "accent": "Ready to Build",
+        "line1": "Ready to Build Something Great?"
+      }
+    },
+    "hero": {
+      "badge": "About Horizon Tech Solutions",
+      "subtitle": "We partner with startups and growing businesses to create custom software that drives real results.",
+      "title": {
+        "accent": "Digital Innovation",
+        "line1": "Powering Business Growth Through",
+        "line2": "Digital Innovation"
+      }
+    },
+    "timeline": {
+      "badge": "Our Journey",
+      "subtitle": "From concept to market leadership, we've grown by staying focused on client success.",
+      "title": "Milestones & Growth"
+    },
+    "values": {
+      "badge": "Core Values",
+      "subtitle": "These principles guide every decision we make and every solution we deliver.",
+      "title": "What We Stand For"
+    },
+    "vision": {
+      "body": "We envision a future where intelligent software is accessible to every business, regardless of size. By combining cutting-edge AI, cloud technology, and thoughtful design, we're building the digital backbone for tomorrow's market leaders.",
+      "label": "Our Vision",
+      "title": "The Future We're Building"
+    }
+  },
+  "why": {
+    "eyebrow": "Why Horizon Tech",
+    "title": "The Partner Built for Your Growth Stage",
+    "subtitle": "We combine startup agility with enterprise-grade engineering to deliver outcomes that matter.",
+    "item1_title": "Startup-Focused Mindset",
+    "item1_desc": "We understand the constraints and urgency of early-stage growth. Our processes are lean, fast, and built for iteration.",
+    "item2_title": "Full-Stack Expertise",
+    "item2_desc": "From frontend design to backend infrastructure and AI integration, our team covers every layer of your product.",
+    "item3_title": "Transparent Communication",
+    "item3_desc": "Weekly updates, clear milestones, and a dedicated project manager keep you informed at every step.",
+    "item4_title": "Scalable Architecture",
+    "item4_desc": "We build for where you're going, not just where you are. Every solution is designed to scale with your growth.",
+    "item5_title": "Post-Launch Support",
+    "item5_desc": "Our relationship doesn't end at launch. We provide ongoing maintenance, monitoring, and feature development.",
+    "item6_title": "Proven Track Record",
+    "item6_desc": "Over 320 projects delivered across fintech, healthtech, e-commerce, and SaaS with a 98% client satisfaction rate.",
+    "card_rating": "4.9/5",
+    "card_sub": "Average client satisfaction across all projects",
+    "card_title": "Proven Track Record",
+    "cta": "Start Your Project",
+    "heading1": "Why Choose Horizon Tech Solutions",
+    "heading2": "We deliver custom solutions that drive real results.",
+    "subtext": "Expert team, agile approach, and a commitment to your success."
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "title": "A Clear Path From Idea to Launch",
+    "subtitle": "Our proven 5-step process ensures every project is delivered on time, on budget, and beyond expectations.",
+    "step1_label": "Discovery",
+    "step1_title": "Understand Your Vision",
+    "step1_desc": "We start with deep discovery sessions to understand your goals, users, and technical requirements.",
+    "step2_label": "Strategy",
+    "step2_title": "Plan the Architecture",
+    "step2_desc": "Our architects design a scalable technical blueprint and project roadmap aligned with your timeline.",
+    "step3_label": "Design",
+    "step3_title": "Craft the Experience",
+    "step3_desc": "Our UX team creates wireframes and high-fidelity prototypes, iterating until the design is exactly right.",
+    "step4_label": "Development",
+    "step4_title": "Build with Precision",
+    "step4_desc": "Agile sprints, code reviews, and continuous integration keep quality high and delivery predictable.",
+    "step5_label": "Launch & Scale",
+    "step5_title": "Deploy and Grow",
+    "step5_desc": "We handle deployment, monitoring, and post-launch optimization so you can focus on your business.",
+    "heading1": "Our Development Process",
+    "heading2": "From Vision to Launch",
+    "subtext": "A proven methodology designed to deliver quality software on time and within budget."
+  },
+  "tech": {
+    "eyebrow": "Our Stack",
+    "title": "Built with Industry-Leading Technologies",
+    "subtitle": "We choose the right tools for each project, drawing from a battle-tested set of modern technologies."
+  },
+  "testimonials": {
+    "eyebrow": "Client Stories",
+    "title": "Trusted by Builders and Founders",
+    "subtitle": "Don't take our word for it. Here's what our clients say about working with Horizon Tech.",
+    "heading1": "Trusted by Growing Businesses",
+    "heading2": "See what our clients say"
+  },
+  "cta_banner": {
+    "eyebrow": "Ready to Build?",
+    "title": "Let's Turn Your Idea Into a Product",
+    "subtitle": "Book a free 30-minute strategy call with our team. No commitment, no pressure — just clarity on your next steps.",
+    "button": "Schedule a Free Call",
+    "secondary": "View Our Services"
+  },
+  "contact": {
+    "eyebrow": "Get in Touch",
+    "title": "Start Your Project Today",
+    "subtitle": "Tell us about your project and we'll get back to you within one business day.",
+    "name_label": "Full Name",
+    "name_placeholder": "Jane Smith",
+    "email_label": "Email Address",
+    "email_placeholder": "jane@company.com",
+    "subject_label": "Subject",
+    "subject_placeholder": "Project inquiry",
+    "message_label": "Message",
+    "message_placeholder": "Tell us about your project, timeline, and budget...",
+    "submit": "Send Message",
+    "sending": "Sending...",
+    "success_title": "Message Sent!",
+    "success_body": "Thank you for reaching out. We'll be in touch within one business day.",
+    "error": "Something went wrong. Please try again or email us directly.",
+    "info_email": "Email Us",
+    "info_phone": "Call Us",
+    "info_address": "Visit Us",
+    "badge": "Get in Touch",
+    "cta": {
+      "eyebrow": "Let's Talk",
+      "subtitle": "Have questions? Our team is ready to discuss your project and explore how we can help.",
+      "title": "Reach Out Today"
+    },
+    "form": {
+      "email": {
+        "label": "Email Address",
+        "placeholder": "you@company.com"
+      },
+      "message": {
+        "chars": "characters",
+        "label": "Message",
+        "placeholder": "Tell us about your project and goals..."
+      },
+      "name": {
+        "label": "Full Name",
+        "placeholder": "Your name"
+      },
+      "privacy": "We respect your privacy. Your information is secure and will only be used to respond to your inquiry.",
+      "subject": {
+        "label": "Subject",
+        "placeholder": "What is this about?"
+      },
+      "submit": {
+        "label": "Send Message",
+        "sending": "Sending..."
+      },
+      "subtitle": "Fill out the form below and we'll get back to you within 24 hours.",
+      "title": "Send Us a Message"
+    },
+    "hero": {
+      "subtitle": "Have a project in mind? Let's discuss how Horizon Tech Solutions can help you succeed.",
+      "title": {
+        "accent": "Let's Connect",
+        "line1": "Let's Connect"
+      }
+    },
+    "hours": {
+      "title": "Business Hours"
+    },
+    "info": {
+      "address": {
+        "label": "Address"
+      },
+      "email": {
+        "label": "Email"
+      },
+      "phone": {
+        "label": "Phone"
+      },
+      "title": "Contact Information"
+    },
+    "map": {
+      "directions": "Get Directions"
+    },
+    "social": {
+      "title": "Follow Us"
+    }
+  },
+  "about_page": {
+    "hero_eyebrow": "About Horizon Tech",
+    "hero_title": "We Build the Technology That Builds Businesses",
+    "hero_subtitle": "Since 2016, we've been the engineering partner of choice for ambitious startups and scaling companies across North America and Europe.",
+    "story_eyebrow": "Our Story",
+    "story_title": "From a Small Team to a Global Partner",
+    "story_body1": "Horizon Tech Solutions was founded in New York in 2016 by a group of engineers who believed that world-class software development shouldn't be reserved for Fortune 500 companies. We set out to give startups and growing businesses access to the same caliber of engineering talent and strategic thinking.",
+    "story_body2": "Today, our team of 40+ engineers, designers, and product strategists has delivered over 320 projects across fintech, healthtech, e-commerce, SaaS, and more. We've helped companies raise funding, launch products, and scale to millions of users.",
+    "values_eyebrow": "What We Stand For",
+    "values_title": "Our Core Values",
+    "value1_title": "Quality Without Compromise",
+    "value1_desc": "We hold ourselves to the highest engineering standards. Every line of code is reviewed, tested, and built to last.",
+    "value2_title": "Client Partnership",
+    "value2_desc": "We treat your business as our own. Your success metrics are our success metrics.",
+    "value3_title": "Continuous Innovation",
+    "value3_desc": "We stay at the forefront of technology so our clients always have access to the latest and most effective solutions.",
+    "value4_title": "Radical Transparency",
+    "value4_desc": "No surprises. Clear timelines, honest estimates, and open communication throughout every engagement.",
+    "team_eyebrow": "The Team",
+    "team_title": "Meet the People Behind the Products",
+    "team_subtitle": "A diverse team of engineers, designers, and strategists united by a passion for building great software.",
+    "cta_title": "Ready to Work Together?",
+    "cta_subtitle": "Let's discuss your project and explore how Horizon Tech can help you build, launch, and scale.",
+    "cta_button": "Start a Conversation"
+  },
+  "services_page": {
+    "hero_eyebrow": "Our Services",
+    "hero_title": "Everything You Need to Build and Scale",
+    "hero_subtitle": "From initial concept to ongoing support, Horizon Tech provides the full spectrum of technology services your business needs to succeed.",
+    "process_title": "How Every Engagement Works",
+    "cta_title": "Not Sure Which Service You Need?",
+    "cta_subtitle": "Book a free consultation and our team will help you identify the right solution for your specific goals.",
+    "cta_button": "Book a Free Consultation"
+  },
+  "cta": {
+    "button_primary": "Start Your Project",
+    "button_secondary": "Schedule a Consultation",
+    "eyebrow": "Ready to transform your business?",
+    "heading1": "Let's Build Something Great Together",
+    "heading2": "Partner with Horizon Tech Solutions",
+    "subtext": "Get in touch with our team to discuss your project and discover how we can accelerate your digital growth."
+  },
+  "privacy": {
+    "badge": "Privacy Policy",
+    "contact": {
+      "body": "Have questions about how we handle your data? Our team is here to help.",
+      "cta": "Contact Us",
+      "title": "Questions About Your Privacy?"
+    },
+    "hero": {
+      "lastUpdated": "Last updated January 2025",
+      "subtitle": "How we protect and respect your information",
+      "title": "Privacy Policy"
+    },
+    "toc": {
+      "title": "Table of Contents"
+    }
+  }
+}
